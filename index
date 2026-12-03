@@ -151,7 +151,7 @@
 
     <script src="https://www.recaptcha.net/recaptcha/api.js" async defer></script>
 
-    <title>FAQ - Nintendo Developer Portal</title>
+    <title>Further Instructions - NDEV Portal</title>
 
 	<meta content="initial-scale=1.0, width=device-width" name="viewport" />
     <meta http-equiv="X-UA-Compatible" content="IE=Edge"/>
@@ -3049,9 +3049,9 @@ Liferay.on(
 <div class="row-fluid">
 <div class="span12 top-banner" id="faq-banner">
 <div class="banner-copy">
-<h2>Frequently Asked Questions</h2>
+<h2>Further Info</h2>
 
-<p>Got questions? We got some answers!</p>
+<p>Got questions about your NDEV/GDEV unit that wasnt mentioned in your training video? Here are some answers!</p>
 </div>
 </div>
 </div>
@@ -3062,41 +3062,44 @@ Liferay.on(
 <div class="span10">
 <ol class="faq">
 	<li>
-	<h5>Do I need to be of legal age to register?</h5>
+	<h5>What manual should i use?</h5>
 
-	<p>Yes. Unfortunately, minors cannot register for the Nintendo Developer Portal.</p>
+	<p>If you are using a GDEV device, You will ALWAYS have to use OSETMV-OLD.mov as that is tailored to the GDEV device.
+	If you are using an NDEV device from version A0.1 to A0.14, Please use OSETMV-NDEVNEW.mov
+	If you are using an NDEV device from version A0.15 - A0.3, Please consult your Security Advisor
+	If you are using an NDEV device on versions A0.31 and up, OR the version is Nx.xx insteaf of Ax.xx, Please consult your Team Manager</p>
 	</li>
 	<li>
-	<h5>Do I have to be a company or have a certain level of development experience?</h5>
+	<h5>What are the games and apps on APPDOWNLOAD.wad</h5>
 
-	<p>No, the Nintendo Developer Portal is for anyone interested in developing software for Nintendo platforms. No prior development experience is required.</p>
+	<p>These are Revoware, Downloadable Content for your Revolution NDEV, All channels may be downloaded and tested
+	with exception for the "Virtual Console Channel", as this is for authorised used only as its low level hardware
+	voltage switching may cause fatalities in operators</p>
 	</li>
 	<li>
-	<h5>How does publishing my content on the Nintendo eShop work? Who gets to control the price, release date and promotional materials?</h5>
+	<h5>PLACEHOLDER 3</h5>
 
-	<p>As the developer, the price, release date and content are all set by you.</p>
+	<p>PLACEHOLDER.</p>
 	</li>
 	<li>
-	<h5>Is this Nintendo’s indie developer program?</h5>
+	<h5>PLACEHOLDER 4</h5>
 
-	<p>No, this is Nintendo’s one and only developer program. The Nintendo Developer Portal is for all Nintendo developers regardless of their size or experience.</p>
+	<p>PLACEHOLDER.</p>
 	</li>
 	<li>
-	<h5>How much does it cost to develop on Nintendo platforms?</h5>
+	<h5>PLACEHOLDER 5</h5>
 
-	<p>Registering for the portal and downloading the tools is completely free.<br />
-	Also, if you plan to release a digital only title, you can use the IARC system to retrieve the age rating for no fee, which will allow you to publish in all the participating countries.<br />
-	All that is left is the cost of acquiring development hardware: you will find more information on this inside the portal.</p>
+	<p>PLACEHOLDER.</p>
 	</li>
 	<li>
-	<h5>Can I use this portal to release a physical product or is this just for digital titles?</h5>
+	<h5>PLACEHOLDER 6</h5>
 
-	<p>Yes, this is Nintendo’s one and only developer program, if you’re interested in retail publishing then you’re in the right place too.</p>
+	<p>PLACEHOLDER.</p>
 	</li>
 	<li>
-	<h5>Can I work from home?</h5>
+	<h5>PLACEHOLDER 7</h5>
 
-	<p>Yes, we accept home offices, you don’t need a business address.</p>
+	<p>PLACEHOLDER.</p>
 	</li>
 </ol>
 </div>
